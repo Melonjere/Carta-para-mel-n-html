@@ -1,99 +1,782 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7dce6">
-<title>Para ti, mi niña</title>
+<title>Para mi Melani hermosa ♡</title>
+
 <style>
-:root{--pink:#f7dce6;--rose:#c85f83;--wine:#73384f;--cream:#fffaf7}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--wine);background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),radial-gradient(circle at 80% 25%,#fff8 0 2px,transparent 3px),linear-gradient(145deg,#fbe8ee,#f4d2df 55%,#e9c4d5);overflow-x:hidden}
-.wrap{min-height:100vh;display:grid;place-items:center;padding:28px 16px;position:relative}
-.glow{position:fixed;width:260px;height:260px;border-radius:50%;background:#fff7;filter:blur(50px);pointer-events:none}
-.glow.one{top:-100px;left:-90px}.glow.two{right:-100px;bottom:-100px}
-main{width:min(100%,560px);text-align:center;position:relative;z-index:1}
-.kicker{font:600 11px/1.4 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#a75a78}
-h1{font-size:clamp(30px,8vw,46px);font-weight:normal;margin:12px 0 8px}
-.sub{font:14px/1.7 Arial,sans-serif;color:#89566b;margin:0 auto 28px;max-width:360px}
-.envelope-area{height:245px;display:grid;place-items:center;perspective:900px}
-.envelope{position:relative;width:min(310px,84vw);height:190px;background:#eaa9c1;border-radius:8px;box-shadow:0 18px 38px #9a526533;cursor:pointer;transition:transform .5s}
-.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#f6c7d7,#df91ad);clip-path:polygon(0 0,50% 58%,100% 0);transform-origin:top;transition:transform .8s;z-index:3;border-radius:8px}
-.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#e58fac,#f3bfd0);clip-path:polygon(0 100%,0 0,50% 55%,100% 0,100% 100%);z-index:2;border-radius:8px}
-.letter-peek{position:absolute;background:#fffaf7;width:84%;height:155px;left:8%;top:15px;border-radius:4px;display:grid;place-items:center;font-size:34px;transition:transform .8s;z-index:1}
-.seal{position:absolute;z-index:4;left:50%;top:54%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#b84f76;color:#fff;display:grid;place-items:center;font-size:23px;box-shadow:0 3px 10px #8e3c5c55}
-.envelope.open:before{transform:rotateX(180deg);z-index:0}.envelope.open .letter-peek{transform:translateY(-75px)}
-.hint{font:12px Arial,sans-serif;color:#945c73;margin-top:8px}
-button{border:0;border-radius:30px;padding:13px 23px;background:#a94f73;color:white;font:600 13px Arial,sans-serif;letter-spacing:.4px;box-shadow:0 7px 18px #a94f7333;cursor:pointer;margin:10px 5px}
-button.secondary{background:#fff8;color:#87445f;border:1px solid #d99ab2;box-shadow:none}
-.card{display:none;text-align:left;background:#fffaf7ef;border:1px solid #fff;border-radius:18px;padding:26px 23px;margin:24px 0 0;box-shadow:0 16px 45px #98536a20;animation:rise .7s ease}
-.card.show{display:block}.card h2{text-align:center;font-weight:normal;font-size:27px;margin:0 0 18px}
-.card p{font-size:16px;line-height:1.85;margin:0 0 13px}
-.sign{text-align:right;font-style:italic;color:#a34e70;margin-top:20px!important}
-.phrases{display:none;margin-top:18px;gap:11px}
-.phrases.show{display:grid}
-.phrase{background:#fffaf7eF;border:1px solid #fff;border-radius:14px;padding:17px 16px;font-size:15px;line-height:1.7;box-shadow:0 8px 22px #98536a12}
-.phrase span{display:block;color:#c16b88;font-size:19px;margin-bottom:5px}
-.end{display:none;margin:22px 0 0;font-size:21px;line-height:1.6}.end.show{display:block}
-footer{font:11px Arial,sans-serif;color:#98677c;margin-top:30px}
-.heart{position:fixed;bottom:-30px;opacity:0;animation:float 8s linear infinite;pointer-events:none}
-@keyframes float{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.55}90%{opacity:.45}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+:root {
+  --pink:#f7dce6;
+  --rose:#c85f83;
+  --wine:#73384f;
+  --cream:#fffaf7;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  min-height:100vh;
+  font-family:Georgia,'Times New Roman',serif;
+  color:var(--wine);
+  background:
+    radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),
+    radial-gradient(circle at 80% 25%,#fff8 0 2px,transparent 3px),
+    linear-gradient(145deg,#fbe8ee,#f4d2df 55%,#e9c4d5);
+  overflow-x:hidden;
+}
+
+.wrap {
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:28px 16px;
+  position:relative;
+}
+
+.glow {
+  position:fixed;
+  width:260px;
+  height:260px;
+  border-radius:50%;
+  background:#fff7;
+  filter:blur(50px);
+  pointer-events:none;
+}
+
+.glow.one {
+  top:-100px;
+  left:-90px;
+}
+
+.glow.two {
+  right:-100px;
+  bottom:-100px;
+}
+
+main {
+  width:min(100%,560px);
+  text-align:center;
+  position:relative;
+  z-index:1;
+}
+
+.kicker {
+  font:600 11px/1.4 Arial,sans-serif;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:#a75a78;
+}
+
+h1 {
+  font-size:clamp(30px,8vw,46px);
+  font-weight:normal;
+  margin:12px 0 8px;
+}
+
+.sub {
+  font:14px/1.8 Arial,sans-serif;
+  color:#89566b;
+  margin:0 auto 28px;
+  max-width:380px;
+}
+
+.envelope-area {
+  height:245px;
+  display:grid;
+  place-items:center;
+  perspective:900px;
+}
+
+.envelope {
+  position:relative;
+  width:min(310px,84vw);
+  height:190px;
+  background:#eaa9c1;
+  border-radius:8px;
+  box-shadow:0 18px 38px #9a526533;
+  cursor:pointer;
+  transition:transform .5s;
+}
+
+.envelope:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(145deg,#f6c7d7,#df91ad);
+  clip-path:polygon(0 0,50% 58%,100% 0);
+  transform-origin:top;
+  transition:transform .8s;
+  z-index:3;
+  border-radius:8px;
+}
+
+.envelope:after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(35deg,#e58fac,#f3bfd0);
+  clip-path:polygon(0 100%,0 0,50% 55%,100% 0,100% 100%);
+  z-index:2;
+  border-radius:8px;
+}
+
+.letter-peek {
+  position:absolute;
+  background:var(--cream);
+  width:84%;
+  height:155px;
+  left:8%;
+  top:15px;
+  border-radius:4px;
+  display:grid;
+  place-items:center;
+  font-size:34px;
+  transition:transform .8s;
+  z-index:1;
+}
+
+.seal {
+  position:absolute;
+  z-index:4;
+  left:50%;
+  top:54%;
+  transform:translate(-50%,-50%);
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  background:#b84f76;
+  color:white;
+  display:grid;
+  place-items:center;
+  font-size:23px;
+}
+
+.envelope.open:before {
+  transform:rotateX(180deg);
+  z-index:0;
+}
+
+.envelope.open .letter-peek {
+  transform:translateY(-75px);
+}
+
+.hint {
+  font:12px Arial,sans-serif;
+  color:#945c73;
+  margin-top:8px;
+}
+
+button {
+  border:0;
+  border-radius:30px;
+  padding:13px 23px;
+  background:#a94f73;
+  color:white;
+  font:600 13px Arial,sans-serif;
+  letter-spacing:.4px;
+  box-shadow:0 7px 18px #a94f7333;
+  cursor:pointer;
+  margin:10px 5px;
+}
+
+button.secondary {
+  background:#fff8;
+  color:#87445f;
+  border:1px solid #d99ab2;
+  box-shadow:none;
+}
+
+.card {
+  display:none;
+  text-align:left;
+  background:#fffaf7ef;
+  border:1px solid white;
+  border-radius:18px;
+  padding:26px 23px;
+  margin:24px 0 0;
+  box-shadow:0 16px 45px #98536a20;
+  animation:rise .7s ease;
+}
+
+.card.show {
+  display:block;
+}
+
+.card h2 {
+  text-align:center;
+  font-weight:normal;
+  font-size:27px;
+  margin:0 0 18px;
+}
+
+.card p {
+  font-size:16px;
+  line-height:1.9;
+  margin:0 0 16px;
+}
+
+.card h3 {
+  text-align:center;
+  color:#b85b7d;
+  font-size:21px;
+  font-weight:normal;
+  margin:30px 0 15px;
+}
+
+.sign {
+  text-align:right;
+  font-style:italic;
+  color:#a34e70;
+  margin-top:25px!important;
+}
+
+.phrases {
+  display:none;
+  margin-top:18px;
+  gap:12px;
+}
+
+.phrases.show {
+  display:grid;
+}
+
+.phrase {
+  background:#fffaf7ef;
+  border:1px solid white;
+  border-radius:14px;
+  padding:18px 16px;
+  font-size:15px;
+  line-height:1.8;
+  box-shadow:0 8px 22px #98536a12;
+  text-align:left;
+  animation:rise .6s ease;
+}
+
+.phrase span {
+  display:block;
+  color:#c16b88;
+  font-size:20px;
+  margin-bottom:7px;
+}
+
+.end {
+  display:none;
+  background:#fffaf7ef;
+  border:1px solid white;
+  border-radius:18px;
+  padding:24px;
+  margin:22px 0 0;
+  font-size:17px;
+  line-height:1.9;
+  animation:rise .8s ease;
+}
+
+.end.show {
+  display:block;
+}
+
+footer {
+  font:11px Arial,sans-serif;
+  color:#98677c;
+  margin-top:30px;
+  line-height:1.7;
+}
+
+.heart {
+  position:fixed;
+  bottom:-30px;
+  opacity:0;
+  animation:float 8s linear infinite;
+  pointer-events:none;
+}
+
+@keyframes float {
+  0% {
+    transform:translateY(0) rotate(0);
+    opacity:0;
+  }
+  10% {opacity:.55;}
+  90% {opacity:.45;}
+  100% {
+    transform:translateY(-110vh) rotate(35deg);
+    opacity:0;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity:0;
+    transform:translateY(18px);
+  }
+  to {
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*:before,*:after {
+    animation:none!important;
+    transition:none!important;
+  }
+}
 </style>
 </head>
+
 <body>
-<div class="glow one"></div><div class="glow two"></div>
-<div class="wrap"><main>
-  <div class="kicker">Un pequeño universo para ti</div>
-  <h1>Gracias por tanto amor</h1>
-  <p class="sub">Hoy quiero recordarte lo mucho que valoro tenerte en mi vida. Esta cartita es para ti, mi niña. 💗</p>
-  <div class="envelope-area"><div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir la carta">
-    <div class="letter-peek">💌</div><div class="seal">♡</div>
-  </div></div>
-  <div class="hint" id="hint">Toca el sobre para descubrir tu cartita</div>
-  <button id="openBtn">Abrir mi carta</button>
 
-  <section class="card" id="letter">
-    <h2>Para mi Melani hermosa ♡</h2>
-    <p>Mi niña hermoyaaa, hoy quería tomarme un momento para agradecerte por todo el amor que me das y por la manera tan bonita en la que formas parte de mi vida. A veces siento que un simple “gracias” se queda demasiado pequeño para expresar todo lo que significas para mí, pero aun así quiero intentarlo.</p>
-    <p>Gracias por estar conmigo, por escucharme, por tenerme paciencia y por apoyarme incluso en esos momentos en los que necesito un poquito de ánimo. Gracias por creer en mí, por impulsarme a seguir adelante y por hacerme sentir que no tengo que enfrentar cada cosa yo solito. Tu apoyo significa muchísimo para mí, más de lo que quizá imaginas.</p>
-    <p>Mi vida, gracias por cada palabra bonita, por cada mensaje, por tus detalles, por tus ocurrencias y por esos pequeños gestos que pueden parecer sencillos, pero que yo guardo con muchísimo cariño. Me haces sentir querido, acompañado y afortunado de poder compartir tantas partes de mi vida contigo.</p>
-    <p>Mi cusina, quiero que sepas que valoro mucho la confianza que compartimos, el tiempo que me dedicas y cada esfuerzo que haces por nuestra relación. No doy por sentado tu cariño ni todo lo que haces. Sé que ambos tenemos nuestros propios días, preocupaciones y cosas por aprender, y por eso agradezco todavía más que podamos acompañarnos y seguir creciendo.</p>
-    <p>Tocina hermosa, también quiero agradecerte por motivarme a ser mejor. No porque tengas que cambiarme ni porque sea tu responsabilidad, sino porque tu presencia me recuerda lo bonito que es tener a alguien a quien cuidar, respetar y hacer feliz. Yo también quiero ser ese apoyo para ti: alguien que te escuche, que celebre tus logros, que respete tus tiempos y que esté presente tanto en los días buenos como en los complicados.</p>
-    <p>Bebé, me encanta saber que tengo a una persona tan especial con quien compartir mis alegrías, mis ideas, mis tonterías y hasta mis silencios. Gracias por permitirme conocerte cada día un poquito más y por dejarme formar parte de tu mundo. Ojalá nunca te falten motivos para sentirte orgullosa de ti misma, porque yo deseo verte cumplir tus metas y ser feliz en todo lo que te propongas.</p>
-    <p>No quiero que pienses que solo valoro los grandes momentos. También agradezco lo cotidiano: preguntarnos cómo estuvo el día, conversar un ratito, reírnos por cualquier cosa o simplemente saber que estamos ahí. Son esas pequeñas cosas las que hacen que mi cariño por ti siga encontrando nuevas razones para crecer.</p>
-    <p>Gracias por tu amor, por tu apoyo, por tu compañía y por ser tú. No puedo prometer que siempre tendré las palabras perfectas, pero sí quiero esforzarme por demostrarte con mis acciones lo mucho que te amo. Quiero que nuestra relación sea un lugar de confianza, respeto, tranquilidad y cariño para los dos.</p>
-    <p>Te amo muchísimo, mi Melani. Gracias por llegar a mi vida, por compartir tu cariño conmigo y por hacer que mi mundo tenga tantos momentos bonitos. Nunca olvides lo valiosa que eres y lo agradecido que estoy de tenerte a mi lado.</p>
-    <p class="sign">Con todo mi AMORRRRRR,<br>Tu goydito Jeremy. 💗</p>
-  </section>
+<div class="glow one"></div>
+<div class="glow two"></div>
 
-  <button class="secondary" id="phrasesBtn">Unas palabritas para ti ♡</button>
-  <section class="phrases" id="phrases">
-    <div class="phrase"><span>♡</span>No sabes lo bonito que es tenerte en mi vida. Gracias por ser parte de mis días.</div>
-    <div class="phrase"><span>✧</span>Tu apoyo me recuerda que no estoy solo y que puedo seguir esforzándome por mis sueños.</div>
-    <div class="phrase"><span>♡</span>De todas las cosas bonitas que me ha regalado la vida, conocerte y compartir mi camino contigo es una de mis favoritas.</div>
-    <div class="phrase"><span>✧</span>No necesito un día especial para agradecerte; cualquier día es bueno para recordarte cuánto te amo.</div>
-    <div class="phrase"><span>♡</span>Gracias por escuchar mis historias, incluso las más largas, y por compartir conmigo hasta las pequeñas tonterías.</div>
-    <div class="phrase"><span>✧</span>Quiero verte cumplir cada una de tus metas. Siempre voy a desear cosas bonitas para ti.</div>
-    <div class="phrase"><span>♡</span>Tu cariño es un regalo que valoro muchísimo. Espero cuidarlo tan bonito como merece.</div>
-    <div class="phrase"><span>✧</span>Si pudiera pedir algo, sería que nunca nos falten las ganas de comprendernos, respetarnos y seguir creciendo juntos.</div>
-    <div class="phrase"><span>♡</span>Gracias por ser mi compañera, mi alegría y una personita tan importante en mi historia.</div>
-  </section>
+<div class="wrap">
+<main>
 
-  <div class="end" id="end">Y si alguna vez olvidas lo especial que eres para mí, vuelve a leer esto. <br><span style="color:#c85f83">Te amo muchísimo, mi niña. ♡</span></div>
-  <button class="secondary" id="endBtn">Una última cosita...</button>
-  <footer>Hecho con muchísimoooo amor, especialmente para ti. ♡</footer>
-</main></div>
+<div class="kicker">Un pequeño universo para nosotros</div>
+
+<h1>Una vez más, para ti ♡</h1>
+
+<p class="sub">
+Parece que no te gustó tanto la sorpresa anterior jiji,
+así que tu goydito decidió intentarlo una vez más.
+Esta vez quiero regalarte algo diferente.
+Algo que puedas leer y guardar en tu corazoncito. 💗
+</p>
+
+<div class="envelope-area">
+  <div class="envelope" id="envelope"
+  role="button" tabindex="0" aria-label="Abrir carta">
+
+    <div class="letter-peek">💌</div>
+    <div class="seal">♡</div>
+
+  </div>
+</div>
+
+<div class="hint" id="hint">
+Toca el sobre, mi niña. Hay algo para ti ♡
+</div>
+
+<button id="openBtn">Descubrir mi sorpresa</button>
+
+<!-- CARTA PRINCIPAL -->
+
+<section class="card" id="letter">
+
+<h2>Para mi Melani hermosa ♡</h2>
+
+<p>
+JAJAJA, bueno mi niña, aquí está tu goydito haciendo
+otro intentito. Pero esta vez quiero que te tomes
+un ratito para leerme, porque hay muchas cositas
+que quisiera decirte y que no siempre consigo
+expresar de la manera que me gustaría.
+</p>
+
+<p>
+Mi Melani, ¿alguna vez te has preguntado cuánto
+puede llegar a significar una persona para alguien?
+Porque yo a veces me pongo a pensar en ti y me
+resulta increíble que una personita pueda ocupar
+un lugar tan bonito en mi corazón.
+</p>
+
+<p>
+No sé exactamente en qué momento te convertiste
+en alguien tan importante para mí. Quizás fue
+con nuestras primeras conversaciones, con nuestras
+risas, con aquellas pequeñas ocurrencias o con
+cada día que fuimos conociéndonos un poquito más.
+Lo que sí sé es que hoy no puedo imaginar mi
+historia sin recordar que en ella estás tú.
+</p>
+
+<h3>♡ Si pudieras verte con mis ojos...</h3>
+
+<p>
+Quisiera que por un momento pudieras mirarte
+a través de mis ojos. Que pudieras entender
+por qué me pareces tan especial, por qué tu
+sonrisa puede alegrarme un día y por qué incluso
+las cosas más sencillas de ti tienen un lugar
+tan bonito en mis pensamientos.
+</p>
+
+<p>
+Me encanta tu forma de ser, tus ocurrencias,
+tus pequeñas manías, tus expresiones y esas
+cositas que quizás tú consideras normales,
+pero que para mí hacen que seas única.
+No necesito que seas perfecta, mi niña.
+Me encanta que seas tú.
+</p>
+
+<p>
+Quiero que nunca sientas que tienes que cambiar
+tu esencia para merecer mi amor. Quiero conocer
+todas tus versiones, acompañarte en tus cambios
+y seguir descubriendo cada detalle de esa
+personita de la que me enamoré.
+</p>
+
+<h3>♡ Lo bonito que es tenerte...</h3>
+
+<p>
+Hay algo muy especial en saber que existes
+y que puedo compartir contigo una parte de
+mi vida. Me gusta pensar en ti durante el día,
+querer contarte cualquier tontería que me suceda,
+imaginar nuestras próximas conversaciones
+y emocionarme por las pequeñas cosas que
+todavía nos quedan por vivir.
+</p>
+
+<p>
+Me gusta cuando hablamos de cualquier cosa,
+cuando nos reímos sin motivo y cuando una
+conversación que parecía durar unos minutos
+termina convirtiéndose en muchísimo más.
+Me gusta que podamos compartir nuestros
+pensamientos y crear recuerdos que solamente
+nosotros entendemos.
+</p>
+
+<p>
+A veces no hacen falta grandes planes para
+ser feliz. A veces basta con tenerte presente,
+saber cómo estás y sentir que seguimos
+formando parte de los días del otro.
+</p>
+
+<h3>♡ Quiero seguir escribiendo nuestra historia...</h3>
+
+<p>
+Mi vida, no quiero imaginar una historia
+perfecta en la que nunca tengamos dificultades.
+Quiero una historia real, en la que aprendamos,
+nos comprendamos, nos respetemos y encontremos
+siempre motivos para cuidar lo que sentimos.
+</p>
+
+<p>
+Quiero verte cumplir tus sueños, conseguir
+tus metas y sentirte orgullosa de cada paso
+que des. Quiero celebrar tus logros, escuchar
+tus nuevas ilusiones y acompañarte mientras
+descubres todo lo que eres capaz de conseguir.
+</p>
+
+<p>
+Quiero muchísimas fotografías contigo,
+nuevos lugares, tardes bonitas, conversaciones
+interminables y recuerdos que algún día
+podamos mirar con una sonrisa.
+</p>
+
+<p>
+Y cuando pasen los años, me encantaría que
+pudiéramos recordar todo esto y pensar en
+lo bonito que fue haber coincidido, habernos
+conocido y haber compartido tantas etapas.
+</p>
+
+<h3>♡ Hay algo que quiero que sepas...</h3>
+
+<p>
+No quiero que midas mi amor solamente por
+la cantidad de mensajes bonitos que pueda
+escribirte. Quiero que también puedas sentirlo
+en mi manera de escucharte, de respetarte,
+de apoyarte y de preocuparme por cómo te encuentras.
+</p>
+
+<p>
+Quiero ser alguien con quien puedas compartir
+tus alegrías y también tus preocupaciones.
+Alguien que se interese por tus sueños y que
+nunca te haga sentir que tus sentimientos
+son poca cosa.
+</p>
+
+<p>
+No sé cuántas veces tendré que decirte
+que te amo para que entiendas lo muchísimo
+que significas para mí, pero no me cansaría
+de intentarlo.
+</p>
+
+<p>
+Porque te amo en las pequeñas cosas,
+en las conversaciones cotidianas,
+en los recuerdos que construimos
+y en todas esas ilusiones que todavía
+me emocionan cuando pienso en nosotros.
+</p>
+
+<h3>♡ Y si pudiera volver a elegir...</h3>
+
+<p>
+Si pudiera regresar al momento en que
+nuestras vidas se cruzaron, volvería a
+elegir conocerte. Volvería a tener esa
+curiosidad por saber más de ti, por
+descubrir tus gustos, tus sueños y
+todas esas cositas que terminaron
+haciéndote tan importante para mí.
+</p>
+
+<p>
+Entre tantas personas y tantos caminos,
+me alegra muchísimo que nuestros caminos
+se hayan encontrado.
+</p>
+
+<p>
+No sé qué nos espera más adelante,
+pero sí sé que quiero seguir creando
+recuerdos contigo, seguir aprendiendo
+a amarte y seguir encontrando nuevas
+razones para sonreír a tu lado.
+</p>
+
+<p>
+Mi niña, eres una de las partes más
+bonitas de mi presente y una personita
+con la que me hace mucha ilusión
+imaginar el futuro.
+</p>
+
+<p class="sign">
+Con todo mi amorrrrr,<br>
+Tu goydito Jeremy. 💗
+</p>
+
+</section>
+
+<!-- FRASES ROMÁNTICAS -->
+
+<button class="secondary" id="phrasesBtn">
+Hay más cositas para ti ♡
+</button>
+
+<section class="phrases" id="phrases">
+
+<div class="phrase">
+<span>♡ Si pudieras verme...</span>
+Entenderías que muchas veces sonrío
+simplemente porque me acordé de ti.
+</div>
+
+<div class="phrase">
+<span>✧ Mi coincidencia favorita...</span>
+De todos los caminos que pude recorrer,
+me alegra muchísimo que uno de ellos
+me llevara hasta ti.
+</div>
+
+<div class="phrase">
+<span>♡ Mi lugar bonito...</span>
+Hay personas que hacen especiales los lugares
+y momentos. Tú haces especiales muchísimos
+de mis días.
+</div>
+
+<div class="phrase">
+<span>✧ Una ilusión...</span>
+Todavía nos quedan tantas fotografías
+por tomar, tantos lugares por conocer
+y tantas historias por contar.
+</div>
+
+<div class="phrase">
+<span>♡ Para mi niña...</span>
+No tienes que ser perfecta para ser
+maravillosa. Tu esencia es una de las
+cosas que más amo de ti.
+</div>
+
+<div class="phrase">
+<span>✧ Mi deseo...</span>
+Ojalá la vida nos permita seguir
+coincidiendo en muchísimos capítulos
+más de esta aventura.
+</div>
+
+<div class="phrase">
+<span>♡ Algo que nunca cambia...</span>
+Por muchos días que pasen, siempre
+habrá algo bonito que me recuerde a ti.
+</div>
+
+<div class="phrase">
+<span>✧ Mi Melani...</span>
+No eres solamente alguien a quien amo.
+Eres alguien a quien admiro, respeto
+y deseo ver feliz.
+</div>
+
+<div class="phrase">
+<span>♡ Y recuerda...</span>
+En este enorme universo, siempre
+serás una personita muy especial
+en mi pequeña historia.
+</div>
+
+</section>
+
+<!-- FINAL -->
+
+<button class="secondary" id="endBtn">
+Hay algo que quiero que recuerdes... 💌
+</button>
+
+<div class="end" id="end">
+
+<p>
+Mi Melani hermosa, llegaste hasta el final
+y quisiera que te quedaras con una última idea.
+</p>
+
+<p>
+No importa cuántas veces te escriba,
+cuántas cartas prepare o cuántas sorpresas
+intente hacerte, siempre habrá algo que
+quiero que tengas presente:
+</p>
+
+<p>
+<strong>
+Me haces muchísima ilusión.
+Me encanta tenerte en mi vida
+y me emociona pensar en todas
+las cosas bonitas que todavía
+podemos vivir juntos.
+</strong>
+</p>
+
+<p>
+Si alguna vez vuelves a leer esta página,
+imagina a tu goydito escribiéndola,
+pensando en ti y buscando la manera
+de recordarte cuánto te ama.
+</p>
+
+<p>
+Y si esta sorpresa tampoco te gustó
+tanto JAJAJA, creo que ya tendré
+que preparar una tercera.
+</p>
+
+<p>
+Pero mientras tanto, quiero que
+nunca olvides esto:
+</p>
+
+<p style="font-size:21px;color:#b84f76;text-align:center;">
+Te amo muchísimo, mi niña. ♡
+</p>
+
+<p style="text-align:center;">
+Mi vida, mi cusina, mi tocina hermosa,
+mi bebé, mi Melani.
+</p>
+
+<p style="text-align:center;font-style:italic;">
+Siempre con muchísimo amor,<br>
+Tu goydito Jeremy. 💗
+</p>
+
+</div>
+
+<footer>
+Hecho con amorrrrrr, especialmente para ti. ♡
+</footer>
+
+</main>
+</div>
+
 <script>
-const env=document.getElementById('envelope'), letter=document.getElementById('letter');
-function openLetter(){env.classList.add('open');letter.classList.add('show');document.getElementById('hint').textContent='Cada palabra está hecha pensando en ti ♡';document.getElementById('openBtn').textContent='Mi carta está abierta';}
-env.addEventListener('click',openLetter);
-env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
-document.getElementById('openBtn').addEventListener('click',openLetter);
-document.getElementById('phrasesBtn').addEventListener('click',()=>document.getElementById('phrases').classList.toggle('show'));
-document.getElementById('endBtn').addEventListener('click',()=>document.getElementById('end').classList.toggle('show'));
-for(let i=0;i<12;i++){const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✧'][i%3];h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*8)+'s';h.style.fontSize=(14+Math.random()*18)+'px';h.style.color='#c76a8c';document.body.appendChild(h);}
+
+// ABRIR EL SOBRE
+
+const env = document.getElementById('envelope');
+const letter = document.getElementById('letter');
+
+function openLetter() {
+  env.classList.add('open');
+  letter.classList.add('show');
+
+  document.getElementById('hint').textContent =
+    'Cada palabra está hecha pensando en ti ♡';
+
+  document.getElementById('openBtn').textContent =
+    'Tu cartita está abierta 💗';
+}
+
+env.addEventListener('click', openLetter);
+
+env.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault();
+    openLetter();
+  }
+});
+
+document.getElementById('openBtn')
+.addEventListener('click', openLetter);
+
+
+// MOSTRAR FRASES
+
+document.getElementById('phrasesBtn')
+.addEventListener('click', () => {
+  const phrases = document.getElementById('phrases');
+
+  phrases.classList.toggle('show');
+
+  document.getElementById('phrasesBtn').textContent =
+    phrases.classList.contains('show')
+    ? 'Cerrar las palabritas ♡'
+    : 'Hay más cositas para ti ♡';
+});
+
+
+// MENSAJE FINAL
+
+document.getElementById('endBtn')
+.addEventListener('click', () => {
+  const end = document.getElementById('end');
+
+  end.classList.toggle('show');
+
+  document.getElementById('endBtn').textContent =
+    end.classList.contains('show')
+    ? 'Volver a cerrar 💗'
+    : 'Hay algo que quiero que recuerdes... 💌';
+});
+
+
+// CORAZONES FLOTANTES
+
+for (let i = 0; i < 15; i++) {
+  const h = document.createElement('span');
+
+  h.className = 'heart';
+  h.textContent = ['♡','♥','✧'][i % 3];
+
+  h.style.left = (Math.random() * 100) + '%';
+  h.style.animationDelay = (Math.random() * 8) + 's';
+  h.style.fontSize = (14 + Math.random() * 18) + 'px';
+  h.style.color = '#c76a8c';
+
+  document.body.appendChild(h);
+}
+
 </script>
+
 </body>
 </html>
